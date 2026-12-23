@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>水果小瑪莉</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><button id="help">玩法</button><h1>水果小瑪莉</h1><button id="sound">音效</button></header>
+<section class="meters">
+<label>金幣<b id="gold"></b></label><label>總押注<b id="amount"></b></label><label>獎金<b id="win">0</b></label>
+</section>
+<section id="board">
+<article id="center">
+<div id="face"><i></i></div>
+<strong id="msg" aria-live="polite"></strong>
+<div id="choices"></div>
+</article>
+</section>
+<section id="chips">籌碼</section>
+<section id="items"></section>
+<footer><button id="clear">清除</button><button id="repeat">重押</button><button id="spin">開始</button></footer>
+</main>
+<dialog><h2>玩法與機率</h2>
+<p>選籌碼後點圖案加注，可同時押多項。開始時扣款，停在押中的圖案就領該項押注 × 倍率，含本金。</p>
+<div id="odds"></div>
+<p>⭐ 隨機亮起多格，逐格派獎，也可能免費轉一次或全盤中獎（各類算一次）。</p>
+<p>🎁 選一個寶箱揭曉總押注倍率。🔥 免費加倍轉動，免費局只開普通格。</p>
+<p>比大小用兩顆骰子，7 點平手，猜對待領獎金翻倍，猜錯歸零。皇冠直接入帳。</p>
+<p>僅供娛樂，金幣無現金價值。本機存檔，請一次只開一個分頁。</p>
+<button id="reset">重設存檔</button> <button id="closeHelp">繼續遊戲</button>
+</dialog>
+<details id="developer" hidden>
+    <summary>開發者模式</summary>
+    <fieldset id="tools">
+        <legend>獨立測試存檔</legend>
+        <label>指定結果 <select id="force"><option value="">隨機</option></select></label>
+        <button id="preview">預覽所選特效</button>
+        <div id="credits"></div>
+        <label><input type="checkbox" id="unlimited"> 無限金幣（餘額固定）</label>
+        <label><input type="checkbox" id="skip"> 跳過動畫</label>
+    </fieldset>
+    <p>依目前押注模擬，未押注時每項押一枚最小籌碼。採正常機率，不含比大小，不動用存檔。</p>
+    <div id="samples"></div>
+    <output id="report" aria-live="polite"></output>
+</details>
+<script src="js/settings.js"></script>
+<script src="js/developer.js"></script>
+<script src="js/language.js"></script>
+<script src="js/platform.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/game.js"></script>
+</html>
